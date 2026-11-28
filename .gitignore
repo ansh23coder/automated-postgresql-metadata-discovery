@@ -1,6 +1,17 @@
+# Virtual Environment
 venv/
+.venv/
+
+# Python
 __pycache__/
 *.py[cod]
-.pytest_cache/
+
+# Environment variables
 .env
-*.log
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
